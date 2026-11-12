@@ -5,7 +5,7 @@
 Learn about the restrictions for working in the free plan.
 
 > ### Note:  
-> Only community support is available for trial accounts and these are not subject to SLAs. Use of trial accounts are subject to additional terms and conditions as provided in the [SAP Business Technology Platform Supplement](https://www.sap.com/about/trust-center/agreements/cloud/cloud-services.html?tag=language:english&search=Supplement%20Business%20Technology%20Platform&sort=latest_desc).
+> Only community support is available for trial accounts and these are not subject to SLAs. Use of trial accounts are subject to additional terms and conditions as provided in the SAP Business Technology Platform [Supplement](https://www.sap.com/about/trust-center/agreements/cloud/cloud-services.html?tag=language:english&search=Supplement%20Business%20Technology%20Platform&sort=latest_desc).
 
 In addition to the regular SAP Business Application Studio [Restrictions](restrictions-76db362.md), when using a trial account the following restrictions also apply:
 
@@ -16,5 +16,4 @@ In addition to the regular SAP Business Application Studio [Restrictions](restri
 -   The session times out after one hour of inactivity.
 -   Dev spaces that have not been in the RUNNING state for 30 consecutive days will be deleted.
 -   When working in the **Full-Stack Application Using Productivity Tools** dev space, a user can deploy a maximum of 2 times.
--   There is a limited quota of AI requests for using Joule. You will be allocated the quota for the 3 months at the beginning of the trial period.
 

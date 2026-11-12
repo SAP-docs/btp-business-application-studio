@@ -20,8 +20,6 @@ To ensure an optimal performance and developer experience, the following restric
 
 -   A user can only have up to 1000 SAP HANA database artifacts on a single project compilation.
 
--   There is a limited monthly quota of AI requests per user for using Joule.
-
 
 If your resource usage is close to any of these restrictions, the system performance may be impacted.
 

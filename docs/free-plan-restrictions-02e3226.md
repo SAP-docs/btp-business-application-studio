@@ -19,7 +19,6 @@ In addition to the regular SAP Business Application Studio [Restrictions](restri
 -   A user can only have 1 dev space in the RUNNING state at a time.
 -   A user can only have a disk space of up to 4 GB per dev space.
 -   When working in the *Full-Stack Application Using Productivity Tools* dev space, a user can deploy a maximum of 2 times.
--   There is a limited monthly quota of AI requests per user for using Joule.
 
 
 

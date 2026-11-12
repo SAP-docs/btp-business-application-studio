@@ -81,6 +81,9 @@ If you are using **build-code** \(SAP Build Code\) or **build-default** \(SAP Bu
 
 ### Using your GitHub Copilot Credentials
 
+> ### Note:  
+> Personal GitHub accounts are not supported. Make sure to sign in with your organization's GitHub account.
+
 1.  Click *GitHub Copilot*.
 
     ![Showing the GitHub CoPilot selection.](images/github_copilot_key_selection_0b53f66.png)

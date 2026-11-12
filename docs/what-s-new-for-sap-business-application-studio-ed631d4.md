@@ -95,6 +95,1234 @@ SAP Business Application Studio
 </td>
 <td valign="top">
 
+Admin Tool
+
+</td>
+<td valign="top">
+
+You can now configure network restrictions for SAP Business Application Studio dev spaces to control outbound \(egress\) communication to external resources.
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+New
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+
+
+</td>
+<td valign="top">
+
+2026-11-11
+
+</td>
+<td valign="top">
+
+T2611a
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+AI Chat
+
+</td>
+<td valign="top">
+
+The complimentary AI usage quota for SAP Business Application Studio in SAP Build Code and SAP Build, expires on December 31, 2026. Starting January 1, 2027, you can continue using AI features through the BYOK \(Bring Your Own Key\) model.
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Announcement
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+2026-10-22
+
+</td>
+<td valign="top">
+
+2026-12-31
+
+</td>
+<td valign="top">
+
+T2613a
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+SAP HANA Development Tooling
+
+</td>
+<td valign="top">
+
+In SAP Build Code, the generative AI features of the SAP HANA Database Explorer are now powered by GitHub Copilot. You can generate SQL from natural language, explain SQL statements, optimize SQL statements, and generate test data for database tables. No additional configuration is required.
+
+See [Generate SQL from Natural Language Using Generative AI](https://help.sap.com/docs/HANA_CLOUD_DATABASE/c2b99f19e9264c4d9ae9221b22f6f589/5e0a1f13559442ce97ba206ebda22f52.html).
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Changed
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+2026-10-28
+
+</td>
+<td valign="top">
+
+2026-10-28
+
+</td>
+<td valign="top">
+
+T2610b
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+Calculation Views
+
+</td>
+<td valign="top">
+
+In the calculation view editor, you can now choose between *Contains* and *Exact Match* modes in the *Find Data Sources* dialog to improve search accuracy and locate data sources more quickly.
+
+See:
+
+-   [Add Data Sources](https://help.sap.com/docs/HANA_CLOUD_DATABASE/d625b46ef0b445abb2c2fd9ba008c265/9a0471a69dfd4f92b8c96cf14c731e12.html)
+-   [Create Analytic Privileges](https://help.sap.com/docs/HANA_CLOUD_DATABASE/d625b46ef0b445abb2c2fd9ba008c265/fae191a207674f8bb7b91c37886717ad.html)
+
+
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Changed
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+T2609b
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+Calculation Views
+
+</td>
+<td valign="top">
+
+In the calculation view editor, you can now use the *Missing Record Search* in the *Debug Query* tab to pinpoint the node in a calculation view where a specific record is filtered or dropped.
+
+See:
+
+-   [Search for Missing Records](https://help.sap.com/docs/HANA_CLOUD_DATABASE/d625b46ef0b445abb2c2fd9ba008c265/848c70167613433689b6a241da2341ec.html)
+-   [Debug Calculation Views](https://help.sap.com/docs/HANA_CLOUD_DATABASE/d625b46ef0b445abb2c2fd9ba008c265/d8374203caa5410da8facd34432d398e.html)
+
+
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+New
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+T2609b
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+SAP HANA Development Tooling
+
+</td>
+<td valign="top">
+
+In the SAP HANA Native Application dev space for SAP Business Application Studio, you can now register MCP servers for GitHub Copilot directly from the SAP HANA Explorer and SAP HANA Database Explorer extensions in VS Code. The registration panel writes the correct entry into mcp.json for you.
+
+See [Register an MCP Server in VS Code](https://help.sap.com/docs/HANA_CLOUD_DATABASE/c2b99f19e9264c4d9ae9221b22f6f589/0c11ff7d73774f95a32c1dc207196962.html).
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Changed
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+T2609b
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+SAP HANA Development Tooling
+
+</td>
+<td valign="top">
+
+In the SAP HANA Native Application dev space for SAP Business Application Studio, you can now use AI assistants such as GitHub Copilot with the SAP HANA Tools MCP server. The MCP server gives the AI live access to your SAP HANA Cloud instance and HDI container, enabling it to validate SQL, deploy HDI artifacts, create virtual tables, and search documentation - without you running any commands manually.
+
+See [Using AI Assistants with the SAP HANA Tools MCP Server](https://help.sap.com/docs/HANA_CLOUD_DATABASE/c2b99f19e9264c4d9ae9221b22f6f589/ae9a5e600f404a81b84fb5d72926c569.html).
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Changed
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+T2609b
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+SAP HANA Development Tooling
+
+</td>
+<td valign="top">
+
+In the SAP HANA Native Application dev space for SAP Business Application Studio, you can now copy AI-generated table data directly to your clipboard in CSV or SQL format, for the current table or all generated tables. Copied content reflects your current edits, including unsaved changes.
+
+See [Export AI-Generated Table Data](https://help.sap.com/docs/HANA_CLOUD_DATABASE/c2b99f19e9264c4d9ae9221b22f6f589/b3639e27f848452d824919f7ef70bb2f.html).
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Changed
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+T2609b
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+SAP HANA Development Tooling
+
+</td>
+<td valign="top">
+
+In the SAP HANA Native Application dev space for BAS, you can now bind an application to a multitenancy HDI container from both the `hana-multitenancy-admin` and `hana-multitenancy` plans, which the bind wizard lists together.
+
+See [Bind an Application to an SAP HANA Cloud Multitenancy HDI Container](https://help.sap.com/docs/HANA_CLOUD_DATABASE/c2b99f19e9264c4d9ae9221b22f6f589/4ceaeaaa83d74a3c9a0689e7c4127d89.html).
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Changed
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+T2609b
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+SAP HANA Development Tooling
+
+</td>
+<td valign="top">
+
+In the SAP HANA Native Application dev space in SAP Business Application Studio, you can now select and download individual trace files from a *Trace Files* table in the Database Explorer.
+
+See [Work with Trace Files](https://help.sap.com/docs/HANA_CLOUD_DATABASE/c2b99f19e9264c4d9ae9221b22f6f589/af2307a303ca4aeb9ccfd9c2eea56d6c.html).
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Changed
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+T2609b
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+SAP HANA Development Tooling
+
+</td>
+<td valign="top">
+
+You can now authenticate to SAP HANA databases using an X.509 certificate in the SAP HANA Database Explorer extension for VS Code and SAP Business Application Studio.
+
+See [View Database Objects with the Database Explorer](https://help.sap.com/docs/HANA_CLOUD_DATABASE/c2b99f19e9264c4d9ae9221b22f6f589/0e5ac0b0625b411c8f05346566a3341f.html).
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Changed
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+T2609b
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+Calculation Views
+
+</td>
+<td valign="top">
+
+In the calculation view editor, each data preview now opens in its own SQL console, preserving any edits or comments in previously opened SQL consoles.
+
+See [Configuring Data Preview Behavior](https://help.sap.com/docs/HANA_CLOUD_DATABASE/d625b46ef0b445abb2c2fd9ba008c265/92883c2b13c74649b183590c4b5744ae.html).
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Changed
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+2026-09-30
+
+</td>
+<td valign="top">
+
+T2609b
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+Calculation Views
+
+</td>
+<td valign="top">
+
+In the calculation view editor, you can now use Artificial Intelligence \(AI\) to generate, explain, and optimize expressions directly in the *Expression* editor
+
+See:
+
+-   [Working with Expressions Using AI](https://help.sap.com/docs/HANA_CLOUD_DATABASE/d625b46ef0b445abb2c2fd9ba008c265/19358c16f6004f9ea06eda13d428f671.html)
+-   [Create Restricted Columns](https://help.sap.com/docs/HANA_CLOUD_DATABASE/d625b46ef0b445abb2c2fd9ba008c265/c93b644f889d437cbfe05cc836990842.html)
+-   [Create Calculated Columns](https://help.sap.com/docs/HANA_CLOUD_DATABASE/d625b46ef0b445abb2c2fd9ba008c265/5b9254316f854d0fbc3c326c88e8d2e8.html)
+
+
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Changed
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+2026-09-16
+
+</td>
+<td valign="top">
+
+2026-09-16
+
+</td>
+<td valign="top">
+
+T2609a
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+Calculation Views
+
+</td>
+<td valign="top">
+
+In the calculation view editor, you can now assign an alias name and alias label to dimension views in a star join node to distinguish multiple instances of the same dimension view in analytic clients.
+
+See [Create Calculation Views with Star Joins](https://help.sap.com/docs/HANA_CLOUD_DATABASE/d625b46ef0b445abb2c2fd9ba008c265/988f5a9bd87c4492ad5c1e6f7936f0b5.html).
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Changed
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+2026-09-02
+
+</td>
+<td valign="top">
+
+2026-09-02
+
+</td>
+<td valign="top">
+
+T2608b
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+Calculation Views
+
+</td>
+<td valign="top">
+
+In the calculation view editor, you can now easily copy the calculation view name.
+
+See [Copy the Calculation View Name](https://help.sap.com/docs/HANA_CLOUD_DATABASE/d625b46ef0b445abb2c2fd9ba008c265/f9dd3400d75741a7a1d845b869ed0ae6.html).
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+New
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+2026-09-16
+
+</td>
+<td valign="top">
+
+2026-09-16
+
+</td>
+<td valign="top">
+
+T2609a
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+Calculation Views
+
+</td>
+<td valign="top">
+
+In the calculation view editor, you can now visualize the impact of columns.
+
+See [View Column Impact](https://help.sap.com/docs/HANA_CLOUD_DATABASE/d625b46ef0b445abb2c2fd9ba008c265/da579d2b54e14f6592069d0c2c376042.html).
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+New
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Application Studio
+
+</td>
+<td valign="top">
+
+2026-09-16
+
+</td>
+<td valign="top">
+
+2026-09-16
+
+</td>
+<td valign="top">
+
+T2609a
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Business Application Studio 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
 Development Experience
 
 </td>
